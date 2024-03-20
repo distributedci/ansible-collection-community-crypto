@@ -1,0 +1,8 @@
+Workflow+1: Jorge Gallegos <jgallego@redhat.com>
+Verified+2: Zuul CI <zuul@softwarefactory-project.io>
+Code-Review+2: Jorge Gallegos <jgallego@redhat.com>
+Submitted-by: Zuul CI <zuul@softwarefactory-project.io>
+Submitted-at: Wed, 20 Mar 2024 20:57:11 +0000
+Reviewed-on: https://softwarefactory-project.io/r/c/ansible-collection-community-crypto/+/31091
+Project: ansible-collection-community-crypto
+Branch: refs/heads/master
