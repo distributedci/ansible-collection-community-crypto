@@ -1,6 +1,6 @@
 Name:           ansible-collection-community-crypto
 Version:        2.18.0
-Release:        1.VERS%{?dist}
+Release:        2.VERS%{?dist}
 Summary:        The community.crypto collection for Ansible
 License:        GPL-3.0-or-later AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND PSF-2.0
 URL:            https://github.com/ansible-collections/community.crypto
@@ -8,7 +8,7 @@ Source:         https://github.com/ansible-collections/community.crypto/archive/
 BuildArch:      noarch
 BuildRequires:  ansible-packaging
 
-Requires:       python3-crypto
+Requires:       python3-cryptography
 # Ansible 2.9 for Rhel 8 and older
 %if 0%{?rhel} && 0%{?rhel} <= 8
 Requires:	    ansible >= 2.3, ansible < 2.10
@@ -65,5 +65,8 @@ echo "--- a/galaxy.yml
 
 
 %changelog
+* Thu Mar 28 2024 Jorge A Gallegos <jgallego@redhat.com> - 2.18.0-2
+- Set correct dependency on python3-cryptography
+
 * Tue Mar 19 2024 Jorge Gallegos <jgallego@redhat.com> 2.18.0-1
 - New Upstream release
